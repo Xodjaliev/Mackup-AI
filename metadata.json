@@ -1,0 +1,5 @@
+{
+  "name": "MockupGenie AI",
+  "description": "Upload your logo and instantly visualize it on high-quality product mockups using Gemini 2.5 Flash. Edit scenes with natural language or generate entirely new 4K assets with Gemini 3 Pro.",
+  "requestFramePermissions": []
+}
