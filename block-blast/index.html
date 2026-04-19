@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, maximum-scale=1.0">
+    <meta name="theme-color" content="#1a1b2e">
+    <title>Block Blast</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <header class="hud">
+            <div class="score-panel">
+                <div class="score-item">
+                    <span class="label">SCORE</span>
+                    <span id="score" class="value">0</span>
+                </div>
+                <div class="score-item best">
+                    <span class="label">BEST</span>
+                    <span id="highscore" class="value">0</span>
+                </div>
+                <button id="restart" class="icon-btn" title="Restart" aria-label="Restart game">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="1 4 1 10 7 10"></polyline>
+                        <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
+                    </svg>
+                </button>
+            </div>
+            <div id="combo" class="combo-banner" aria-hidden="true"></div>
+        </header>
+
+        <main class="game-area">
+            <canvas id="board" aria-label="Game board"></canvas>
+            <canvas id="fx" class="fx-layer" aria-hidden="true"></canvas>
+        </main>
+
+        <section id="tray" class="tray" aria-label="Available pieces"></section>
+
+        <section id="daily" class="daily" aria-label="Daily quests"></section>
+
+        <div id="game-over" class="overlay hidden" role="dialog" aria-modal="true">
+            <div class="overlay-card">
+                <h2>Game Over</h2>
+                <p class="sub">Ни одна фигура не помещается</p>
+                <div class="overlay-stats">
+                    <div><span class="label">Score</span><span id="final-score">0</span></div>
+                    <div><span class="label">Best</span><span id="final-best">0</span></div>
+                </div>
+                <button id="overlay-restart" class="primary-btn">Играть снова</button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
